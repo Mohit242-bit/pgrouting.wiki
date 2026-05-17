@@ -69,7 +69,7 @@ Link to PR or to Tag based on the final status
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
 | 1st Mentor |[@cvvergara](https://github.com/cvvergara)| Vicky Vergara |
-| 2nd Mentor | [@robe2](https://github.com/robe2) || Regina Obe |
+| 2nd Mentor | [@robe2](https://github.com/robe2) | Regina Obe |
 | Student Developer |[@Mohit242-bit](https://github.com/Mohit242-bit) | Mohit Rawat |
 
 # Timeline & weekly report
@@ -99,7 +99,7 @@ Report:
 - [ ] Final wiki summary written
 - [ ] Final report submitted
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -125,7 +125,7 @@ Report:
 - [ ] Mentor feedback addressed
 - [ ] Final report draft started
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail]TBD)
 
 </details>
 
@@ -151,7 +151,7 @@ Report:
 - [ ] Full pipeline end-to-end integration test passing
 - [ ] Mentor feedback addressed
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -177,7 +177,7 @@ Report:
 - [ ] Idempotency verified (re-run returns 0 rows)
 - [ ] Planarity preserved after augmentation confirmed
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -228,7 +228,7 @@ Report:
 - [ ] Already-maximal-planar returns empty set correctly
 - [ ] E = 3V-6 verified on all test graphs
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -256,7 +256,7 @@ Report:
 - [ ] C4 -> K4 triangulation working (adds 2 diagonals)
 - [ ] Midterm deliverables submitted
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -282,7 +282,7 @@ Report:
 - [ ] `triangulation_visitor` and `end_face()` studied
 - [ ] CMakeLists.txt updated for Phase 2
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -308,7 +308,7 @@ Report:
 - [ ] Idempotency verified
 - [ ] Phase 1 deliverable submitted for mentor review
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -335,7 +335,7 @@ Report:
 - [ ] pgTap `no_crash_test.pg` complete
 - [ ] pgTap `types_check.pg` complete
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -361,7 +361,7 @@ Report:
 - [ ] Vertex descriptor -> pgRouting ID mapping working
 - [ ] End-to-end working on 7-vertex walkthrough graph
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -387,7 +387,7 @@ Report:
 - [ ] All Phase 1 file structure created
 - [ ] CMakeLists.txt updated
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -418,7 +418,7 @@ Report:
 - [ ] Test graphs designed and submitted for approval
 - [ ] Mentor clarifications received
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 ### Week -2 (May 11 ~ May 18)
 
@@ -439,7 +439,7 @@ Report:
 - [ ] pgRouting execution pipeline studied
 - [ ] Researched implementation approach from scratch
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 ### Week -3 (May 1 ~ May 10)
 
@@ -457,7 +457,7 @@ Report:
 - [x] Prepared Wiki (copied from proposal)
 - [ ] Worked on edges problem (maximal planar and biconnected planar should return edges or not in the output)
 
-[[Link to report mail](https://claude.ai/chat/TBD)](TBD)
+[Link to report mail](TBD)
 
 </details>
 
