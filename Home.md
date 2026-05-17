@@ -62,7 +62,6 @@ Link to PR or to Tag based on the final status
 
 [Link to proposal PDF](https://docs.google.com/document/d/1oBRIi2BeM8xjnd8vazMc8FYTTlOw9RRExNLy7aQS_Do/edit?tab=t.0)
 
-</details>
 
 ## Participants
 
@@ -125,7 +124,7 @@ Report:
 - [ ] Mentor feedback addressed
 - [ ] Final report draft started
 
-[Link to report mail]TBD)
+[Link to report mail](TBD)
 
 </details>
 
@@ -506,11 +505,18 @@ TBD
 
 # References
 
-1. [[boost::make_biconnected_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_biconnected_planar.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/make_biconnected_planar.html)
-2. [[boost::make_maximal_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_maximal_planar.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/make_maximal_planar.html)
-3. [[Boyer-Myrvold Planarity Testing/Embedding - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html)
-4. [[biconnected_components (Tarjan) - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/biconnected_components.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/biconnected_components.html)
-5. [[planar_face_traversal - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html)
-6. [[planar_canonical_ordering - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_canonical_ordering.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_canonical_ordering.html)
-7. [[chrobak_payne_straight_line_drawing - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/chrobak_payne_drawing.html)](https://www.boost.org/doc/libs/release/libs/graph/doc/chrobak_payne_drawing.html)
-8. [[pgRouting Sample Data](https://docs.pgrouting.org/latest/en/sampledata.html)](https://docs.pgrouting.org/latest/en/sampledata.html)
+1. [boost::make_biconnected_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_biconnected_planar.html)
+
+2. [boost::make_maximal_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_maximal_planar.html)
+
+3. [Boyer-Myrvold Planarity Testing/Embedding - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html)
+
+4. [biconnected_components (Tarjan) - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/biconnected_components.html)
+
+5. [planar_face_traversal - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html)
+
+6. [planar_canonical_ordering - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_canonical_ordering.html)
+
+7. [chrobak_payne_straight_line_drawing - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/chrobak_payne_drawing.html)
+
+8. [pgRouting Sample Data](https://docs.pgrouting.org/latest/en/sampledata.html)
